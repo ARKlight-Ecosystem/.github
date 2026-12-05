@@ -62,12 +62,12 @@ arklight pack ARK -o site.ark   # one portable .ark bundle
 | [**ARKlight**](https://github.com/ARKlight-Ecosystem/ARKlight) | The Python compiler and CLI: source → AST → validated, backend-independent IR → HTML / CSS / JS backends. Where sites are authored and where the language evolves (`main`). | GPL-3.0-or-later |
 | [**ARKlight-Alpha**](https://github.com/ARKlight-Ecosystem/ARKlight-Alpha) | The dedicated repo for ARKlight's in-development channel — new language and compiler work lands here before it's stable enough for `main`. | GPL-3.0-or-later |
 | [**C_ARKlight**](https://github.com/ARKlight-Ecosystem/C_ARKlight) | The compiler core in C (`libcarklight`): a small, dependency-free library behind a stable ABI that builds sites from the `.arklight` encoding of the IR. Work in progress. | GPL-3.0-or-later |
-| [**ARKlight.dev**](https://github.com/ARKlight-Ecosystem/ARKlight.dev) | The public ARKlight website — built in ARKlight itself, source and build step both public. | None |
+| [**ARKlight.dev**](https://github.com/ARKlight-Ecosystem/ARKlight.dev) | The public ARKlight website — built in ARKlight itself, source and build step both public. | MIT |
 | [**Skills**](https://github.com/ARKlight-Ecosystem/Skills) | ARKlight Skill Collections: Agent Skills that teach Claude (or any SKILL.md-compatible agent) how to actually build with ARKlight. | MIT |
 | [**ARKlight Viewer for Android**](https://github.com/ARKlight-Ecosystem/ARKlight-Viewer-for-Android-Devices) | Tap a `.ark` bundle and browse the whole multi-page site offline, with no server. Sealed and passphrase-protected bundles supported. Android 7.0+. | Apache-2.0 |
 | [**ARKlight Component Collections**](https://github.com/ARKlight-Ecosystem/ARKlight-Component-Collections) | ACC: the planned package and distribution system for ARKlight components, actions, styles, and other extensions. Early design stage. | Apache-2.0 |
-| [**Data_Viz_With_ARKlight_Alpha_Compiler**](https://github.com/ARKlight-Ecosystem/Data_Viz_With_ARKlight_Alpha_Compiler) | A worked example, not just a write-up: an 11-page "ARKlight vs. traditional frontend frameworks" comparison site, built in ARKlight about ARKlight, shipped as a sealed `.ark` bundle. | None |
-| [**.github**](https://github.com/ARKlight-Ecosystem/.github) | This repo: the org profile, the [ecosystem-wide docs index](https://github.com/ARKlight-Ecosystem/.github/blob/main/Docs/Readme.md), and where to send cross-project feature proposals. | None |
+| [**Data_Viz_With_ARKlight_Alpha_Compiler**](https://github.com/ARKlight-Ecosystem/Data_Viz_With_ARKlight_Alpha_Compiler) | A worked example, not just a write-up: an 11-page "ARKlight vs. traditional frontend frameworks" comparison site, built in ARKlight about ARKlight, shipped as a sealed `.ark` bundle. | MIT |
+| [**.github**](https://github.com/ARKlight-Ecosystem/.github) | This repo: the org profile, the [ecosystem-wide docs index](https://github.com/ARKlight-Ecosystem/.github/blob/main/Docs/Readme.md), and where to send cross-project feature proposals. | MIT |
 
 ## How the pieces fit
 
