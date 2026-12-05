@@ -4,8 +4,8 @@ The central documentation index for the ARKlight ecosystem. It **links** to the 
 does not move or copy them. Every document stays in the repository that owns it, and this
 page is the one place that maps them all.
 
-> **Verified against:** ARKlight `alpha` @ `10fa1b2` (2026-09-24) and `main` @ `4e684183`
-> (2026-09-24); C_ARKlight @ `a87a9ba`; ARKlight Component Collections @ `c8dcbb4`;
+> **Verified against:** ARKlight `alpha` @ `4621f16` and `main` @ `068035b` (both
+> 2026-12-05); C_ARKlight @ `c03384f`; ARKlight Component Collections @ `c8dcbb4`;
 > ARKlight Viewer @ `5acab6f`.
 > ARKlight links point at the **`alpha`** branch, where the docs and the language are
 > developed. `main` catches up in releases and is older.
