@@ -1,8 +1,8 @@
 <table width="100%">
 <tr>
-<td width="200" valign="middle" align="center">
+<td width="180" valign="middle" align="center">
 
-<img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/alpha/ARKlight-logo.png" alt="ARKlight" width="180" height="180">
+<img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/ARKlight-logo.png" alt="Rei">
 
 </td>
 <td valign="middle">
@@ -11,6 +11,18 @@
 # ARKlight Ecosystem
 
 **Write Python. Ship plain dependency free Website. A ecosystem where developers work with a structured component API, while the output remains ordinary, dependency-free `Hyper Text Markup Language` `Cascading Style Sheets` `JavaScript`. and the tools that grow around it.**
+
+Motto: **Write Once, Compile Everywhere**
+
+
+
+[![PyPI](https://img.shields.io/pypi/v/arklight?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/arklight/)
+[![Python](https://img.shields.io/badge/python-%3E%3D3.10-3776AB?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/arklight/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Farklight.arklight-compiler.workers.dev%2F&style=flat-square&label=website)](https://arklight.arklight-compiler.workers.dev/)
+[![GitHub Stars](https://img.shields.io/github/stars/ARKlight-Ecosystem/ARKlight?style=flat-square&logo=github)](https://github.com/ARKlight-Ecosystem/ARKlight)
+[![Website Source](https://img.shields.io/badge/website-source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ARKlight-Ecosystem/ARKlight.dev)
+
+
 
 </div>
 </td>
