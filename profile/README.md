@@ -51,7 +51,7 @@ def home():
 ```
 
 ```bash
-arklight build site.py.         # writes ARK/index.html
+arklight build site.py         # writes ARK/index.html
 arklight pack ARK -o site.ark   # one portable .ark bundle
 ```
 
@@ -59,8 +59,8 @@ arklight pack ARK -o site.ark   # one portable .ark bundle
 
 | Repository | What it is | License |
 |---|---|---|
-| [**ARKlight**](https://github.com/ARKlight-Ecosystem/ARKlight) | The Python compiler and CLI: source → AST → validated, backend-independent IR → HTML / CSS / JS backends. Where sites are authored and where the language evolves (`main`). | GPL-3.0-or-later |
-| [**ARKlight-Alpha**](https://github.com/ARKlight-Ecosystem/ARKlight-Alpha) | The dedicated repo for ARKlight's in-development channel — new language and compiler work lands here before it's stable enough for `main`. | GPL-3.0-or-later |
+| [**ARKlight**](https://github.com/ARKlight-Ecosystem/ARKlight) | The Python compiler and CLI: source → AST → validated, backend-independent IR → HTML / CSS / JS backends. The stable channel (`main`), the repo PyPI releases are published from. | GPL-3.0-or-later |
+| [**ARKlight-Alpha**](https://github.com/ARKlight-Ecosystem/ARKlight-Alpha) | The in-development channel, formerly the `alpha` branch of ARKlight and now its own repo. New language and compiler work, and the full docs set, land here before they are stable enough for `main`. | GPL-3.0-or-later |
 | [**C_ARKlight**](https://github.com/ARKlight-Ecosystem/C_ARKlight) | The compiler core in C (`libcarklight`): a small, dependency-free library behind a stable ABI that builds sites from the `.arklight` encoding of the IR. Work in progress. | GPL-3.0-or-later |
 | [**ARKlight.dev**](https://github.com/ARKlight-Ecosystem/ARKlight.dev) | The public ARKlight website — built in ARKlight itself, source and build step both public. | MIT |
 | [**IDE-Plugins**](https://github.com/ARKlight-Ecosystem/IDE-Plugins) | Editor integrations, all thin clients over ARKlight's own `arklight search --serve` endpoint: component autocomplete, hover docs, typo-tolerant lookups. VS Code is the reference build; JetBrains, Neovim, Sublime Text, and Zed are planned. | Apache-2.0 |
@@ -110,7 +110,7 @@ the drawing board.
 ```bash
 git clone https://github.com/ARKlight-Ecosystem/ARKlight.git
 cd ARKlight
-pip install -e .                              # Python 3.10+
+ARKLIGHT_ACCEPT_LICENSE=1 pip install -e .   # Python 3.10+; accepts the license terms once
 arklight build examples/hello_site/site.py
 ```
 
