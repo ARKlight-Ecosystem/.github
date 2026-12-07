@@ -1,0 +1,73 @@
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking! A few details up front make it much easier to help you. 🚀
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: First check
+      description: Please confirm all of the following.
+      options:
+        - label: I added a descriptive title.
+          required: true
+        - label: I searched existing Discussions and issues and didn't find the answer.
+          required: true
+        - label: I looked through the [ecosystem docs](https://github.com/ARKlight-Ecosystem/.github/blob/main/Docs/Readme.md).
+          required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal `site.py`
+      description: |
+        The smallest self-contained example that shows your use case. If someone can copy it,
+        run `arklight build`, and see the problem right away, you'll get help much faster.
+      placeholder: |
+        # include <stdlib.ARKlight>
+
+        site = Site()
+
+        @site.page("/")
+        def home():
+            return Page(Heading("Hello"))
+      render: python
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What are you trying to do, what did you expect, and what happens instead? Include any build error text.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ARKlight version
+      description: Output of `arklight --version`.
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Which channel?
+      options:
+        - ARKlight (stable, from PyPI)
+        - ARKlight-Alpha (in development)
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      multiple: true
+      options:
+        - Linux
+        - Windows
+        - macOS
+        - Other
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help, such as screenshots or which repo this relates to.

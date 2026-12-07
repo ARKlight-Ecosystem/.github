@@ -1,0 +1,47 @@
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Cross-project proposals are welcome here. 💡
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: First check
+      options:
+        - label: I searched existing Discussions and didn't find this idea.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or use case does this solve?
+      description: Describe what you're trying to do, not just the feature you want.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed idea
+      description: What would you like to see? Sketch an example of how it might look in a `site.py` if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: What are you doing today, and what else did you consider?
+  - type: dropdown
+    id: repos
+    attributes:
+      label: Which parts of the ecosystem does this touch?
+      multiple: true
+      options:
+        - ARKlight (compiler)
+        - ARKlight-Alpha
+        - C_ARKlight
+        - IDE-Plugins
+        - Viewer for Android
+        - Component Collections (ACC)
+        - Skills
+        - Docs / website
+        - Not sure
