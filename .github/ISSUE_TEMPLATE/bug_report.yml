@@ -1,0 +1,26 @@
+name: Bug report
+description: Something doesn't build or renders wrong.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ARKlight version
+      description: Output of `arklight --version` (and whether you use ARKlight or ARKlight-Alpha).
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal `site.py`
+      description: The smallest example that reproduces the problem.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+      description: What you expected, what happened, and any build error text.
+    validations:
+      required: true

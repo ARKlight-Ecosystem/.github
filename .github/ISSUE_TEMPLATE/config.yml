@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    about: Ask a question or propose a feature. Please start a Discussion first.
+    url: https://github.com/ARKlight-Ecosystem/.github/discussions
+  - name: Security vulnerability
+    about: Please report privately, not in a public issue.
+    url: https://github.com/ARKlight-Ecosystem/.github/blob/main/SECURITY.md
